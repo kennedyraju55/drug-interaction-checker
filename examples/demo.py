@@ -28,14 +28,14 @@ def main():
     # Parse a comma-separated medication string into a cleaned list.
     print("📝 Example: parse_medications()")
     result = parse_medications(
-        medications_str="ibuprofen"
+        medications_str=["aspirin", "ibuprofen"]
     )
     print(f"   Result: {result}")
     print()
     # Send medication list to the LLM for interaction analysis.
     print("📝 Example: check_interactions()")
     result = check_interactions(
-        medications=["aspirin", "ibuprofen"]
+        medications=["item1", "item2", "item3"]
     )
     print(f"   Result: {result}")
     print()
